@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320">
+      <stop offset="0%" stop-color="#0A0E1A"/>
+      <stop offset="100%" stop-color="#1A1F2E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="320" rx="12" fill="url(#bg)"/>
+
+  <rect x="40" y="50" width="80" height="4" rx="2" fill="#3B82F6"/>
+
+  <text x="40" y="110" font-family="monospace, 'Courier New'" font-size="52" font-weight="bold" fill="#FFFFFF" letter-spacing="3">CLAUDE SKILLS</text>
+  <text x="40" y="160" font-family="monospace, 'Courier New'" font-size="52" font-weight="bold" fill="#3B82F6" letter-spacing="3">PACK · ES</text>
+
+  <text x="40" y="195" font-family="monospace, 'Courier New'" font-size="16" fill="#94A3B8">Seleccion curada de skills, MCPs y repos · 2026</text>
+
+  <text x="40" y="240" font-family="monospace, 'Courier New'" font-size="13">
+    <tspan fill="#60A5FA">desarrollo</tspan><tspan fill="#64748B"> context7 · task master · playwright · gstack</tspan>
+  </text>
+  <text x="40" y="258" font-family="monospace, 'Courier New'" font-size="13">
+    <tspan fill="#60A5FA">marketing</tspan><tspan fill="#64748B"> marketing-claude-code · seo · brand · remotion</tspan>
+  </text>
+  <text x="40" y="276" font-family="monospace, 'Courier New'" font-size="13">
+    <tspan fill="#60A5FA">investigacion</tspan><tspan fill="#64748B"> autoresearch · tavily · firecrawl</tspan>
+  </text>
+  <text x="40" y="294" font-family="monospace, 'Courier New'" font-size="13">
+    <tspan fill="#60A5FA">orquestacion</tspan><tspan fill="#64748B"> superpowers · claude-squad · n8n</tspan>
+  </text>
+
+  <rect x="0" y="300" width="900" height="20" fill="#05090F"/>
+  <text x="40" y="314" font-family="monospace, 'Courier New'" font-size="11" fill="#64748B">by Victor Perez · MIT License · castellano</text>
+</svg>
